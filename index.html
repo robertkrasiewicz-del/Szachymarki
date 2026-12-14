@@ -59,10 +59,6 @@
 </head>
 <body class="font-sans antialiased selection:bg-forest-800 selection:text-white">
 
-  <!-- FACEBOOK SDK (DO WTYCZKI PAGE PLUGIN) -->
-  <div id="fb-root"></div>
-  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/pl_PL/sdk.js#xfbml=1&version=v21.0"></script>
-
   <!-- NAWIGACJA -->
   <header class="sticky top-0 z-40 bg-forest-950/95 backdrop-blur-md border-b border-white/10 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
@@ -279,7 +275,7 @@
     </div>
   </section>
 
-  <!-- WIADOMOŚCI / AKTUALNOŚCI (WTYCZKA FACEBOOK PAGE PLUGIN) -->
+  <!-- WIADOMOŚCI / AKTUALNOŚCI (BEZPOŚREDNIE IFRAME FACEBOOK PAGE PLUGIN) -->
   <section id="wiadomosci" class="py-20 sm:py-24 bg-cream-100 border-y border-stone-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
@@ -341,33 +337,24 @@
           </div>
         </div>
 
-        <!-- Prawa kolumna: Osadzona wtyczka Facebook Page Plugin -->
+        <!-- Prawa kolumna: Bezpośrednie iframe z postami Facebooka -->
         <div class="lg:col-span-7 flex justify-center">
-          <div class="w-full max-w-[540px] bg-white rounded-3xl p-4 sm:p-6 border border-stone-200/80 shadow-md flex flex-col items-center">
-            <div
-              class="fb-page"
-              data-href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/"
-              data-tabs="timeline"
-              data-width="500"
-              data-height="680"
-              data-small-header="false"
-              data-adapt-container-width="true"
-              data-hide-cover="false"
-              data-show-facepile="true"
-            >
-              <blockquote cite="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/" class="fb-xfbml-parse-ignore py-8 px-4 text-center space-y-3">
-                <p class="font-serif text-xl font-bold text-forest-950">UKS TSz Zieloni Zielonka</p>
-                <p class="text-xs text-stone-500">Ładowanie aktualności z Facebooka... Jeśli ramka nie wyświetla się z powodu blokady plików cookie w przeglądarce, kliknij przycisk poniżej:</p>
-                <a
-                  href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1877F2] text-white text-xs font-bold"
-                >
-                  Zobacz posty na Facebooku →
-                </a>
-              </blockquote>
-            </div>
+          <div class="w-full max-w-[540px] bg-white rounded-3xl p-4 sm:p-6 border border-stone-200/80 shadow-md flex flex-col items-center overflow-hidden">
+            <iframe
+              src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F61596424238570&tabs=timeline&width=500&height=680&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+              width="500"
+              height="680"
+              style="border:none;overflow:hidden;max-width:100%;"
+              scrolling="no"
+              frameborder="0"
+              allowfullscreen="true"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              title="Wiadomości z Facebooka — UKS TSz Zieloni Zielonka"
+            ></iframe>
+            <p class="mt-3 text-[11px] text-stone-400 text-center">
+              Jeśli okno powyżej nie ładuje się w Twojej przeglądarce (np. przez blokadę plików cookie),
+              <a href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/" target="_blank" rel="noopener noreferrer" class="text-[#1877F2] font-semibold underline">otwórz profil bezpośrednio na Facebooku</a>.
+            </p>
           </div>
         </div>
       </div>
