@@ -1,5 +1,15 @@
 [
   {
+    "title": "Nadzwyczajne Walne Zebranie Członków UKS TSz Zeloni Zielonka",
+    "date": "20.12.2026",
+    "tag": "Aktualność klubowa",
+    "desc": "Przewidywany porządek obrad:",
+    "fullDesc": "Porządek obrad:\n1. Otwarcie Nadzwyczajnego Walnego Zebrania Członków.\n2. Wybór Prezydium Zebrania (Przewodniczącego, Zastępcy oraz Sekretarza/Protokolanta).\n3. Stwierdzenie prawidłowości zwołania zebrania i ustalenie liczby członków uprawnionych do głosowania.\n4. Przedstawienie przyczyn zmiany nazwy i siedziby Stowarzyszenia.\n5. Podjęcie uchwały w sprawie zmiany nazwy Stowarzyszenia.\n6. Podjęcie uchwały w sprawie zmiany siedziby Stowarzyszenia.\n7. Podjęcie uchwały w sprawie zmiany Statutu Stowarzyszenia (w tym aktualizacji § 1, § 2 oraz wpisania siedziby w § 3).\n8. Podjęcie uchwały w sprawie przyjęcia tekstu jednolitego Statutu Stowarzyszenia.\n9. Upoważnienie Zarządu do zgłoszenia zmian w ewidencji prowadzonej przez Starostę Wołomińskiego oraz dokonania aktualizacji danych Stowarzyszenia.\n10. Wolne wnioski.\n11. Zamknięcie zebrania.",
+    "place": "",
+    "system": "",
+    "poster": "Gemini_Generated_Image_8o9ykk8o9ykk8o9y.jpg"
+  },
+  {
     "title": "Podsumowanie roku 2026",
     "date": "04.12.2026",
     "tag": "Aktualność klubowa",
@@ -8,25 +18,5 @@
     "place": "",
     "system": "",
     "poster": "42038.jpg"
-  },
-  {
-    "title": "Mistrzostwa Mazowsza Juniorów w Szachach Szybkich — Łochów",
-    "date": "5 grudnia 2026",
-    "tag": "Szachy Szybkie P'10+5",
-    "desc": "Turniej wojewódzki w Pałacu i Folwarku Łochów na dystansie 9 rund w grupach wiekowych od C/D-8 do C/D-18.",
-    "fullDesc": "Zapraszamy zawodników klubu na Mistrzostwa Mazowsza Juniorów w Szachach Szybkich rozgrywane w Pałacu i Folwarku Łochów (ul. Marii Konopnickiej 10, 07-130 Łochów).\n\nRozgrywki odbędą się na dystansie 9 rund tempem 10 minut + 5 sekund na ruch w poszczególnych grupach wiekowych. Zgłoszenia zbiorowe przyjmuje trener klubu — prosimy o potwierdzenie udziału z wyprzedzeniem.",
-    "place": "Pałac i Folwark Łochów, ul. Marii Konopnickiej 10",
-    "system": "9 rund, tempo 10 min + 5 s",
-    "poster": "Plakat1.jpg"
-  },
-  {
-    "title": "Mistrzostwa Mazowsza Juniorów w Szachach Błyskawicznych — Warszawa",
-    "date": "13 grudnia 2026",
-    "tag": "Szachy Błyskawiczne P'3+2",
-    "desc": "Dynamiczny turniej mistrzowski w SP nr 406 w Warszawie (Białołęka) na dystansie 11 rund dla juniorów.",
-    "fullDesc": "Mistrzostwa Mazowsza Juniorów w Szachach Błyskawicznych odbędą się w Szkole Podstawowej nr 406 w Warszawie (ul. Świderska 93, Białołęka).\n\nZawodnicy rozegrają 11 rund tempem 3 minuty + 2 sekundy na ruch. Zachęcamy do zabrania kompletu niezbędnych dokumentów zawodniczych oraz zgłoszenia chęci startu u trenera.",
-    "place": "SP nr 406, ul. Świderska 93, Warszawa",
-    "system": "11 rund, tempo 3 min + 2 s",
-    "poster": "Plakat2.jpg"
   }
 ]
