@@ -275,89 +275,22 @@
     </div>
   </section>
 
-  <!-- WIADOMOŚCI / AKTUALNOŚCI (BEZPOŚREDNIE IFRAME FACEBOOK PAGE PLUGIN) -->
+  <!-- WIADOMOŚCI / AKTUALNOŚCI (ŁADOWANE Z wiadomosci.json) -->
   <section id="wiadomosci" class="py-20 sm:py-24 bg-cream-100 border-y border-stone-200/70">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
         <div>
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Aktualności na żywo</span>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Aktualności turniejowe</span>
           <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-950 mt-2">
-            Wiadomości z Facebooka
+            Wiadomości i komunikaty
           </h2>
         </div>
-        <a
-          href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1877F2] hover:bg-[#166fe5] text-white text-xs sm:text-sm font-bold transition shadow-sm self-start md:self-auto"
-        >
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
-          </svg>
-          <span>Otwórz profil na Facebooku →</span>
-        </a>
+        <p class="text-sm text-stone-600 max-w-md">
+          Kliknij wiadomość, aby przeczytać pełny opis i szczegóły organizacyjne, lub powiększ plakat.
+        </p>
       </div>
 
-      <div class="grid lg:grid-cols-12 gap-8 items-start">
-        <!-- Lewa kolumna: Informacja i zachęta do obserwowania -->
-        <div class="lg:col-span-5 bg-white rounded-3xl p-7 sm:p-8 border border-stone-200/80 shadow-sm space-y-5">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emeraldClub/15 text-forest-900 text-xs font-bold">
-            <span class="w-2 h-2 rounded-full bg-emeraldClub animate-pulse"></span>
-            Aktualizacje automatyczne
-          </div>
-          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest-950 leading-snug">
-            Relacje z turniejów, zdjęcia i komunikaty klubowe
-          </h3>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            Wszystkie najnowsze wpisy publikowane na naszym oficjalnym profilu na Facebooku pojawiają się tutaj automatycznie. Kliknij <strong>Obserwuj stronę</strong> w oknie obok, aby nie przegapić żadnego turnieju ani zmian w grafiku zajęć.
-          </p>
-          <div class="pt-4 border-t border-stone-100 space-y-3 text-xs text-stone-600">
-            <p class="flex items-center gap-2.5">
-              <span class="w-6 h-6 rounded-lg bg-forest-900 text-gold-400 flex items-center justify-center font-bold shrink-0">✓</span>
-              <span>Wyniki i zdjęcia z Mistrzostw Mazowsza i ligi</span>
-            </p>
-            <p class="flex items-center gap-2.5">
-              <span class="w-6 h-6 rounded-lg bg-forest-900 text-gold-400 flex items-center justify-center font-bold shrink-0">✓</span>
-              <span>Komunikaty organizacyjne o turniejach klasyfikacyjnych</span>
-            </p>
-            <p class="flex items-center gap-2.5">
-              <span class="w-6 h-6 rounded-lg bg-forest-900 text-gold-400 flex items-center justify-center font-bold shrink-0">✓</span>
-              <span>Informacje o naborach i zajęciach w Markach</span>
-            </p>
-          </div>
-          <div class="pt-2">
-            <a
-              href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white font-bold text-sm transition"
-            >
-              Przejdź bezpośrednio do Facebooka →
-            </a>
-          </div>
-        </div>
-
-        <!-- Prawa kolumna: Bezpośrednie iframe z postami Facebooka -->
-        <div class="lg:col-span-7 flex justify-center">
-          <div class="w-full max-w-[540px] bg-white rounded-3xl p-4 sm:p-6 border border-stone-200/80 shadow-md flex flex-col items-center overflow-hidden">
-            <iframe
-              src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F61596424238570&tabs=timeline&width=500&height=680&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
-              width="500"
-              height="680"
-              style="border:none;overflow:hidden;max-width:100%;"
-              scrolling="no"
-              frameborder="0"
-              allowfullscreen="true"
-              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-              title="Wiadomości z Facebooka — UKS TSz Zieloni Zielonka"
-            ></iframe>
-            <p class="mt-3 text-[11px] text-stone-400 text-center">
-              Jeśli okno powyżej nie ładuje się w Twojej przeglądarce (np. przez blokadę plików cookie),
-              <a href="https://www.facebook.com/people/UKS-TSz-Zieloni-Zielonka/61596424238570/" target="_blank" rel="noopener noreferrer" class="text-[#1877F2] font-semibold underline">otwórz profil bezpośrednio na Facebooku</a>.
-            </p>
-          </div>
-        </div>
-      </div>
+      <div id="news-container" class="grid lg:grid-cols-2 gap-8"></div>
     </div>
   </section>
 
@@ -697,6 +630,52 @@
     </div>
   </footer>
 
+  <!-- MODAL PEŁNEGO OPISU WIADOMOŚCI -->
+  <div id="news-detail-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm p-4 flex items-center justify-center" onclick="if(event.target === this) closeNewsDetailModal();">
+    <div class="relative max-w-3xl w-full bg-white rounded-3xl overflow-hidden border border-stone-200 shadow-2xl max-h-[90vh] flex flex-col">
+      <div id="news-detail-img-wrap" class="hidden relative bg-forest-950 max-h-72 overflow-hidden shrink-0">
+        <img id="news-detail-img" src="" alt="" class="w-full h-72 object-cover" />
+        <button id="news-detail-zoom-btn" type="button" class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-forest-950/85 hover:bg-forest-900 text-white text-xs font-semibold backdrop-blur-sm transition">
+          Powiększ plakat 🔍
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-forest-700">
+            <span id="news-detail-date" class="px-3 py-1 rounded-full bg-forest-800/10"></span>
+            <span id="news-detail-tag" class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-600"></span>
+          </div>
+          <button type="button" onclick="closeNewsDetailModal()" class="px-3.5 py-1.5 rounded-full bg-stone-100 hover:bg-stone-200 text-forest-950 text-xs font-bold transition">
+            Zamknij ✕
+          </button>
+        </div>
+
+        <h3 id="news-detail-title" class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-forest-950 leading-tight"></h3>
+
+        <div id="news-detail-body" class="text-sm sm:text-base text-stone-700 leading-relaxed whitespace-pre-line"></div>
+
+        <div class="bg-cream-50 rounded-2xl p-4 sm:p-5 border border-stone-200/80">
+          <p class="text-xs font-bold uppercase tracking-wider text-forest-900 mb-2">Szczegóły organizacyjne i zgłoszenia</p>
+          <ul id="news-detail-meta" class="text-xs sm:text-sm text-stone-700 space-y-1.5"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PODGLĄDU PLAKATU -->
+  <div id="poster-modal" class="hidden fixed inset-0 z-[60] bg-black/85 backdrop-blur-sm p-4 flex items-center justify-center" onclick="if(event.target === this) closePosterModal();">
+    <div class="relative max-w-3xl w-full bg-forest-950 rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 text-white">
+        <h4 id="poster-modal-title" class="font-bold text-sm sm:text-base pr-4"></h4>
+        <button type="button" onclick="closePosterModal()" class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold text-white">Zamknij ✕</button>
+      </div>
+      <div class="p-4 bg-black/50 flex justify-center max-h-[80vh] overflow-auto">
+        <img id="poster-modal-img" src="" alt="Podgląd plakatu" class="max-h-[74vh] w-auto rounded-xl object-contain" />
+      </div>
+    </div>
+  </div>
+
   <script>
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -709,6 +688,184 @@
       if (select) select.value = groupValue;
       document.getElementById('zapisy').scrollIntoView({ behavior: 'smooth' });
     }
+
+    function openPosterModal(src, title) {
+      const modal = document.getElementById('poster-modal');
+      document.getElementById('poster-modal-img').src = src;
+      document.getElementById('poster-modal-title').textContent = title;
+      modal.classList.remove('hidden');
+    }
+
+    function closePosterModal() {
+      document.getElementById('poster-modal').classList.add('hidden');
+    }
+
+    function resolveNewsPosterPath(posterFile) {
+      const clean = String(posterFile || '').trim();
+      if (!clean) return '';
+      if (/^(https?:\/\/|\/|wiadomosci\/)/i.test(clean)) return clean;
+      return `wiadomosci/${clean}`;
+    }
+
+    function escHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function escAttr(str) {
+      return escHtml(str).replace(/'/g, '&#39;');
+    }
+
+    // =========================================================================
+    // ŁADOWANIE WIADOMOŚCI Z wiadomosci.json (Z ZAPASOWĄ LISTĄ DOMYŚLNĄ)
+    // =========================================================================
+    const fallbackNews = [
+      {
+        title: 'Mistrzostwa Mazowsza Juniorów w Szachach Szybkich — Łochów',
+        date: '5 grudnia 2026',
+        tag: 'Szachy Szybkie P\'10+5',
+        desc: 'Turniej wojewódzki w Pałacu i Folwarku Łochów (ul. Marii Konopnickiej 10, 07-130 Łochów) rozgrywany na dystansie 9 rund w grupach wiekowych od C/D-8 do C/D-18.',
+        fullDesc: 'Turniej wojewódzki w Pałacu i Folwarku Łochów (ul. Marii Konopnickiej 10, 07-130 Łochów) rozgrywany na dystansie 9 rund w grupach wiekowych od C/D-8 do C/D-18.\n\nTempo gry wynosi 10 minut + 5 sekund na posunięcie. Zgłoszenia zawodników klubu przyjmuje trener oraz sekretariat mailowy.',
+        place: 'Pałac i Folwark Łochów, ul. Marii Konopnickiej 10',
+        system: '9 rund, tempo 10 min + 5 s',
+        poster: 'wiadomosci/Plakat1.jpg'
+      },
+      {
+        title: 'Mistrzostwa Mazowsza Juniorów w Szachach Błyskawicznych — Warszawa',
+        date: '13 grudnia 2026',
+        tag: 'Szachy Błyskawiczne P\'3+2',
+        desc: 'Dynamiczny turniej mistrzowski w SP nr 406 w Warszawie (ul. Świderska 93, Białołęka) na dystansie 11 rund dla juniorów zrzeszonych w klubach mazowieckich.',
+        fullDesc: 'Dynamiczny turniej mistrzowski w SP nr 406 w Warszawie (ul. Świderska 93, Białołęka) na dystansie 11 rund dla juniorów zrzeszonych w klubach mazowieckich.\n\nTempo gry wynosi 3 minuty + 2 sekundy na posunięcie. Prosimy o wcześniejsze potwierdzenie udziału u trenera klubu.',
+        place: 'SP nr 406, ul. Świderska 93, Warszawa',
+        system: '11 rund, tempo 3 min + 2 s',
+        poster: 'wiadomosci/Plakat2.jpg'
+      }
+    ];
+
+    let loadedNewsItems = [];
+
+    function openNewsDetailModal(index) {
+      const item = loadedNewsItems[index];
+      if (!item) return;
+
+      const posterFile = resolveNewsPosterPath(item.poster);
+      const imgWrap = document.getElementById('news-detail-img-wrap');
+      const imgEl = document.getElementById('news-detail-img');
+      const zoomBtn = document.getElementById('news-detail-zoom-btn');
+
+      if (posterFile) {
+        imgEl.src = posterFile;
+        imgEl.alt = `Plakat: ${item.title}`;
+        imgEl.onerror = () => imgWrap.classList.add('hidden');
+        imgWrap.classList.remove('hidden');
+        zoomBtn.onclick = () => openPosterModal(posterFile, `${item.title} (${item.date})`);
+      } else {
+        imgWrap.classList.add('hidden');
+      }
+
+      document.getElementById('news-detail-date').textContent = item.date || '';
+      document.getElementById('news-detail-tag').textContent = item.tag || 'Aktualność';
+      document.getElementById('news-detail-title').textContent = item.title || '';
+      document.getElementById('news-detail-body').textContent = (item.fullDesc || '').trim() || item.desc || '';
+
+      const detailsRows = [];
+      if (item.place) detailsRows.push(`<li><strong>Miejsce:</strong> ${escHtml(item.place)}</li>`);
+      if (item.system) detailsRows.push(`<li><strong>Tempo / system:</strong> ${escHtml(item.system)}</li>`);
+      detailsRows.push('<li><strong>Zgłoszenia klubowe:</strong> przez trenera lub mailowo na <em>uks.tsz.zielonizielonka@gmail.com</em></li>');
+      document.getElementById('news-detail-meta').innerHTML = detailsRows.join('');
+
+      document.getElementById('news-detail-modal').classList.remove('hidden');
+    }
+
+    function closeNewsDetailModal() {
+      document.getElementById('news-detail-modal').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closePosterModal();
+        closeNewsDetailModal();
+      }
+    });
+
+    function renderNewsCards(items) {
+      loadedNewsItems = items || [];
+      const container = document.getElementById('news-container');
+      container.innerHTML = '';
+
+      loadedNewsItems.forEach((item, index) => {
+        const posterFile = resolveNewsPosterPath(item.poster);
+
+        const article = document.createElement('article');
+        article.className = 'bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-md hover:border-forest-700/40 transition flex flex-col cursor-pointer group';
+        article.onclick = () => openNewsDetailModal(index);
+
+        const posterBlock = posterFile
+          ? `<div class="relative bg-forest-950 aspect-[16/10] overflow-hidden">
+               <img
+                 src="${escAttr(posterFile)}"
+                 alt="Plakat: ${escAttr(item.title)}"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+               />
+               <div style="display:none;" class="w-full h-full chess-pattern flex-col items-center justify-center p-6 text-center text-white">
+                 <span class="px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 text-xs font-bold uppercase tracking-wider mb-3">${escHtml(posterFile)}</span>
+                 <p class="font-serif text-2xl font-bold">${escHtml(item.title)}</p>
+                 <p class="text-sm text-stone-300 mt-1">${escHtml(item.date)}</p>
+               </div>
+               <button
+                 type="button"
+                 onclick="event.stopPropagation(); openPosterModal('${escAttr(posterFile)}', '${escAttr(item.title)} (${escAttr(item.date)})');"
+                 class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-forest-950/85 hover:bg-forest-900 text-white text-xs font-semibold backdrop-blur-sm transition"
+               >
+                 Powiększ plakat 🔍
+               </button>
+             </div>`
+          : '';
+
+        article.innerHTML = `
+          ${posterBlock}
+          <div class="p-7 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-forest-700 mb-3">
+                <span class="px-3 py-1 rounded-full bg-forest-800/10">${escHtml(item.date)}</span>
+                <span class="px-3 py-1 rounded-full bg-gold-500/15 text-gold-600">${escHtml(item.tag || 'Aktualność')}</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-forest-950 group-hover:text-forest-800 transition">
+                ${escHtml(item.title)}
+              </h3>
+              <p class="text-stone-600 text-sm leading-relaxed mt-3">
+                ${escHtml(item.desc)}
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-forest-800">
+              <span class="group-hover:text-gold-600 transition">Czytaj pełny opis i szczegóły →</span>
+            </div>
+          </div>
+        `;
+        container.appendChild(article);
+      });
+    }
+
+    async function loadNewsJson() {
+      try {
+        const res = await fetch('wiadomosci.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('Brak wiadomosci.json');
+        const data = await res.json();
+        const list = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+        if (list.length) {
+          renderNewsCards(list);
+          return;
+        }
+      } catch (_) {}
+      renderNewsCards(fallbackNews);
+    }
+
+    loadNewsJson();
 
     // =========================================================================
     // KONTRASTOWE FIGURY SZACHOWE SVG
